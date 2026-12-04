@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Equipment</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={user:'cus',key:'equipment',title:'Equipment Management',sub:'Inventory, assignment and return tracking · Module 5'}</script>
+<aside class="side"></aside>
+<div class="main"><header class="top"></header>
+<main class="content">
+  <section class="cards c4">
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#e0f2fe;color:#0369a1" data-i="box"></div>Total Items</div><div class="val">100</div><div class="note">Firearms, radios, vehicles, body cams</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#dbeafe;color:#1d4ed8" data-i="users"></div>Assigned</div><div class="val" style="color:#1d4ed8">62</div><div class="note">Held by 31 officers</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#dcfce7;color:#15803d" data-i="check"></div>Available</div><div class="val" style="color:#15803d">33</div><div class="note">Ready to issue</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#fef3c7;color:#b45309" data-i="alert"></div>Under Maintenance</div><div class="val" style="color:#b45309">5</div><div class="note">Not available for assignment</div></div>
+  </section>
+
+  <div class="toolbar">
+    <div class="inp grow"><span data-i="search"></span>Search serial no., item or holder</div>
+    <div class="chips"><span class="chip on">All</span><span class="chip">Firearm</span><span class="chip">Radio</span><span class="chip">Vehicle</span><span class="chip">Body Cam</span><span class="chip">Other</span></div>
+    <div class="inp"><span>Status:</span><span class="v">All</span><span class="chev">▼</span></div>
+    <span class="sp"></span>
+    <div class="btn"><span data-i="download"></span>Export CSV</div>
+    <div class="btn pri"><span data-i="plus"></span>Add Equipment</div>
+  </div>
+
+  <section class="grid" style="grid-template-columns:1.9fr 1fr">
+    <div class="panel">
+      <div class="ph"><h2>Equipment Inventory</h2><span class="muted" style="margin-left:auto">Showing 10 of 100</span></div>
+      <table><thead><tr><th>Serial No.</th><th>Item</th><th>Condition</th><th>Holder</th><th>Issued</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+        <tr class="sel"><td class="mono strong">FA-0412</td><td>9mm service pistol</td><td>Good</td><td>R. Castillo · 0214</td><td class="muted">Mar 14, 2026</td><td><span class="b bl">Assigned</span></td><td><span class="btn sm"><span data-i="refresh"></span>Return</span></td></tr>
+        <tr><td class="mono strong">FA-0413</td><td>9mm service pistol</td><td>Good</td><td class="muted">—</td><td class="muted">—</td><td><span class="b g">Available</span></td><td><span class="btn sm pri" style="background:var(--navy);color:#fff;border-color:var(--navy)">Assign</span></td></tr>
+        <tr><td class="mono strong">RD-0088</td><td>Handheld radio</td><td>Good</td><td class="muted">—</td><td class="muted">—</td><td><span class="b g">Available</span></td><td><span class="btn sm pri" style="background:var(--navy);color:#fff;border-color:var(--navy)">Assign</span></td></tr>
+        <tr><td class="mono strong">RD-0071</td><td>Handheld radio</td><td>Fair</td><td>R. Castillo · 0214</td><td class="muted">Mar 14, 2026</td><td><span class="b bl">Assigned</span></td><td><span class="btn sm"><span data-i="refresh"></span>Return</span></td></tr>
+        <tr><td class="mono strong">RD-0091</td><td>Handheld radio</td><td>Good</td><td>K. Lacson · 0231</td><td class="muted">Dec 3, 2026</td><td><span class="b bl">Assigned</span></td><td><span class="btn sm"><span data-i="refresh"></span>Return</span></td></tr>
+        <tr><td class="mono strong">BC-0031</td><td>Body camera</td><td>Good</td><td>J. Abad · 0187</td><td class="muted">Jun 2, 2026</td><td><span class="b bl">Assigned</span></td><td><span class="btn sm"><span data-i="refresh"></span>Return</span></td></tr>
+        <tr><td class="mono strong">BC-0034</td><td>Body camera</td><td>Good</td><td class="muted">—</td><td class="muted">—</td><td><span class="b g">Available</span></td><td><span class="btn sm pri" style="background:var(--navy);color:#fff;border-color:var(--navy)">Assign</span></td></tr>
+        <tr><td class="mono strong">BC-0029</td><td>Body camera</td><td style="color:#b91c1c;font-weight:600">Damaged</td><td class="muted">—</td><td class="muted">—</td><td><span class="b a">Under maintenance</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+        <tr><td class="mono strong">VH-0007</td><td>Patrol vehicle</td><td style="color:#b45309;font-weight:600">Needs repair</td><td class="muted">—</td><td class="muted">—</td><td><span class="b a">Under maintenance</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+        <tr><td class="mono strong">VH-0003</td><td>Patrol vehicle</td><td>Good</td><td>K. Lacson · 0231</td><td class="muted">Jan 8, 2026</td><td><span class="b bl">Assigned</span></td><td><span class="btn sm"><span data-i="refresh"></span>Return</span></td></tr>
+      </tbody></table>
+      <div class="pager"><span>Showing 1–10 of 100 items</span><span class="sp"></span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">…</span><span class="pg">10</span><span class="pg">›</span></div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="ph"><h2>Assign Equipment</h2><span class="b g" style="margin-left:auto">Available</span></div>
+        <div class="pb">
+          <div class="box" style="display:flex;gap:12px;align-items:center;margin-bottom:14px"><div class="tag" style="background:#e0f2fe;color:#0369a1" data-i="box"></div><div><div class="mono strong" style="font-size:13px">RD-0088</div><div class="muted">Handheld radio · Condition: Good</div></div></div>
+          <div class="field"><label>Assign to officer <i>*</i></label><div class="ctl">0187 · J. Abad · Active<span class="chev">▼</span></div><div class="hint">Only active officers can receive equipment.</div></div>
+          <div class="field"><label>Date issued <i>*</i></label><div class="ctl">2026-12-03</div></div>
+          <div style="display:flex;gap:10px"><div class="btn pri"><span data-i="check"></span>Confirm assignment</div><div class="btn">Cancel</div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Assignment History</h2><span class="mono strong" style="margin-left:auto;font-size:12px">FA-0412</span></div>
+        <div class="pb">
+          <div class="tl">
+            <div class="it"><div class="h"><b>Issued to R. Castillo · 0214</b> · Mar 14, 2026</div><div class="tx">Condition: Good · currently held</div></div>
+            <div class="it"><div class="h"><b>Returned by E. Ramos · 0078</b> · Mar 10, 2026</div><div class="tx">Condition on return: Good</div></div>
+            <div class="it"><div class="h"><b>Issued to E. Ramos · 0078</b> · Jan 5, 2025</div><div class="tx">Condition: Good</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="foot"><span>Role-scoped view: Equipment Custodian can add, update, assign and return equipment · Incidents, Cases and Warrants are hidden for this role</span><span>All records shown are fictional demo data</span></div>
+</main></div>
+<script src="rms.js"></script></body></html>
