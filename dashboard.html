@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Dashboard</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={key:'dashboard',title:'Operations Overview',sub:'Station-wide snapshot · Thursday, December 3, 2026'}</script>
+<aside class="side"></aside>
+<div class="main">
+  <header class="top"></header>
+  <main class="content">
+    <div class="alert"><span data-i="pin"></span><span><b>1 incident</b> is waiting for location mapping (geocode status <b>PENDING</b>). Filing was not blocked; the system will retry automatically.</span><a href="incidents.html">Review incidents →</a></div>
+
+    <section class="cards c5">
+      <div class="card m"><div class="lab"><div class="ic" style="background:#dbeafe;color:#1d4ed8" data-i="alert"></div>Open Incidents</div><div class="val">24</div><div class="note"><span class="up">▲ 3</span> today · 5 in review</div></div>
+      <div class="card m"><div class="lab"><div class="ic" style="background:#ede9fe;color:#6d28d9" data-i="folder"></div>Open Cases</div><div class="val">11</div><div class="note">4 high priority · 3 active</div></div>
+      <div class="card m"><div class="lab"><div class="ic" style="background:#dcfce7;color:#15803d" data-i="file"></div>Active Warrants</div><div class="val">9</div><div class="note">2 pending Chief approval</div></div>
+      <div class="card m"><div class="lab"><div class="ic" style="background:#fef3c7;color:#b45309" data-i="clock"></div>Expiring in 7 Days</div><div class="val" style="color:#b45309">3</div><div class="note"><span class="warn">1 warrant · 2 permits</span> need action</div></div>
+      <div class="card m"><div class="lab"><div class="ic" style="background:#e0f2fe;color:#0369a1" data-i="box"></div>Equipment</div>
+        <div class="val" style="font-size:24px;margin:12px 0 0;white-space:nowrap">62 <span style="font-size:12px;color:#64748b;font-weight:600">assigned</span> <span style="color:#cbd5e1">|</span> 33 <span style="font-size:12px;color:#64748b;font-weight:600">available</span></div>
+        <div class="bar"><i style="width:62%;background:#1d4ed8"></i><i style="width:33%;background:#16a34a"></i><i style="width:5%;background:#f59e0b"></i></div>
+        <div class="legend"><span><span class="dot" style="background:#1d4ed8"></span>Assigned</span><span><span class="dot" style="background:#16a34a"></span>Available</span><span><span class="dot" style="background:#f59e0b"></span>Maint. <b>5</b></span></div></div>
+    </section>
+
+    <section class="grid" style="grid-template-columns:1.55fr 1fr">
+      <div class="panel">
+        <div class="ph"><h2>Recent Incident Reports</h2><a class="link" href="incidents.html">View all incidents →</a></div>
+        <table><thead><tr><th>Incident No.</th><th>Type</th><th>Location</th><th>Coordinates / Geocode</th><th>Status</th></tr></thead><tbody>
+          <tr><td class="id">INC-2026-01032</td><td>Theft</td><td>123 Rizal St., Poblacion<div class="muted">Reported by Badge 0214</div></td><td><span class="mono">14.5995, 120.9842</span><br><span class="b g" style="margin-top:3px">Geocoded</span></td><td><span class="b bl">Submitted</span></td></tr>
+          <tr><td class="id">INC-2026-01033</td><td>Vandalism</td><td>45 Mabini Ave., San Roque<div class="muted">Reported by Badge 0187</div></td><td><span class="mono" style="color:#94a3b8">— , —</span><br><span class="b a" style="margin-top:3px">Pending · not yet mapped</span></td><td><span class="b bl">Submitted</span></td></tr>
+          <tr><td class="id">INC-2026-01031</td><td>Assault</td><td>Purok 3, Brgy. Bagumbayan<div class="muted">Reported by Badge 0102</div></td><td><span class="mono">14.6012, 120.9779</span><br><span class="b g" style="margin-top:3px">Geocoded</span></td><td><span class="b a">Under review</span></td></tr>
+          <tr><td class="id">INC-2026-01029</td><td>Burglary</td><td>12 Luna St., Poblacion<div class="muted">Reported by Badge 0214</div></td><td><span class="mono">14.5981, 120.9856</span><br><span class="b g" style="margin-top:3px">Geocoded</span></td><td><span class="b g">Approved</span></td></tr>
+          <tr><td class="id">INC-2026-01027</td><td>Traffic Accident</td><td>National Hwy. km 12<div class="muted">Reported by Badge 0231</div></td><td><span class="mono">14.6150, 120.9702</span><br><span class="b p" style="margin-top:3px">Manual entry</span></td><td><span class="b g">Approved</span></td></tr>
+        </tbody></table>
+      </div>
+
+      <div class="panel">
+        <div class="ph"><h2>Warrants &amp; Permits · Expiry Watch</h2><a class="link" href="warrants_permits.html">Open module →</a></div>
+        <div class="list">
+          <div class="row"><div class="tag" style="background:#fee2e2;color:#b91c1c" data-i="file"></div><div><div class="t">WRT-2026-00041 · Arrest warrant</div><div class="d">Case CASE-2026-00018</div></div><div class="right"><span class="b r">Expired</span><div class="d">Dec 2</div></div></div>
+          <div class="row"><div class="tag" style="background:#fef3c7;color:#b45309" data-i="file"></div><div><div class="t">WRT-2026-00044 · Search warrant</div><div class="d">Case CASE-2026-00021 · Active</div></div><div class="right"><span class="b a">Expiring</span><div class="d days" style="color:#b45309">in 2 days</div></div></div>
+          <div class="row"><div class="tag" style="background:#fef3c7;color:#b45309" data-i="shield"></div><div><div class="t">PRM-2026-00117 · Firearm licence</div><div class="d">Holder: M. Santos · Active</div></div><div class="right"><span class="b a">Expiring</span><div class="d days" style="color:#b45309">in 5 days</div></div></div>
+          <div class="row"><div class="tag" style="background:#fef3c7;color:#b45309" data-i="shield"></div><div><div class="t">PRM-2026-00122 · Event permit</div><div class="d">Holder: Poblacion Fiesta Org. · Active</div></div><div class="right"><span class="b a">Expiring</span><div class="d days" style="color:#b45309">in 7 days</div></div></div>
+          <div class="row"><div class="tag" style="background:#dbeafe;color:#1d4ed8" data-i="file"></div><div><div class="t">WRT-2026-00047 · Arrest warrant</div><div class="d">Case CASE-2026-00023</div></div><div class="right"><span class="b bl">Pending approval</span><div class="d">Awaiting Chief</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" style="grid-template-columns:1.55fr 1fr">
+      <div class="panel">
+        <div class="ph"><h2>Case Snapshot</h2><a class="link" href="cases.html">View all cases →</a></div>
+        <table><thead><tr><th>Case No.</th><th>Title</th><th>Lead Investigator</th><th>Priority</th><th>Status</th></tr></thead><tbody>
+          <tr><td class="id">CASE-2026-00023</td><td>Poblacion store thefts</td><td>Insp. A. Villanueva</td><td><span class="b r">High</span></td><td><span class="b bl">Under investigation</span></td></tr>
+          <tr><td class="id">CASE-2026-00021</td><td>Bagumbayan burglary series</td><td>Insp. J. Navarro</td><td><span class="b a">Medium</span></td><td><span class="b p">Pending prosecution</span></td></tr>
+          <tr><td class="id">CASE-2026-00018</td><td>Highway hit-and-run</td><td>Insp. A. Villanueva</td><td><span class="b r">High</span></td><td><span class="b bl">Under investigation</span></td></tr>
+          <tr><td class="id">CASE-2026-00016</td><td>San Roque vandalism</td><td>Insp. L. Bautista</td><td><span class="b s">Low</span></td><td><span class="b s">Open</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Equipment Status</h2><a class="link" href="equipment.html">Open inventory →</a></div>
+        <table><thead><tr><th>Serial No.</th><th>Item</th><th>Holder</th><th>Status</th></tr></thead><tbody>
+          <tr><td class="mono">FA-0412</td><td>Service pistol</td><td>Badge 0214</td><td><span class="b bl">Assigned</span></td></tr>
+          <tr><td class="mono">RD-0088</td><td>Handheld radio</td><td>—</td><td><span class="b g">Available</span></td></tr>
+          <tr><td class="mono">BC-0031</td><td>Body camera</td><td>Badge 0187</td><td><span class="b bl">Assigned</span></td></tr>
+          <tr><td class="mono">VH-0007</td><td>Patrol vehicle</td><td>—</td><td><span class="b a">Under maintenance</span></td></tr>
+        </tbody></table>
+      </div>
+    </section>
+    <div class="foot"><span>Role-scoped view: Chief / Supervisor · Session expires after 15 min of inactivity</span><span>All records shown are fictional demo data</span></div>
+  </main>
+</div>
+<script src="rms.js"></script></body></html>

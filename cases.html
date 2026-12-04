@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Cases</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={key:'cases',title:'Case Filing',sub:'Case management and investigation tracking · Module 3'}</script>
+<aside class="side"></aside>
+<div class="main"><header class="top"></header>
+<main class="content">
+  <div class="toolbar">
+    <div class="inp grow"><span data-i="search"></span>Search case no., title or keyword</div>
+    <div class="inp"><span>Priority:</span><span class="v">All</span><span class="chev">▼</span></div>
+    <div class="inp"><span>Investigator:</span><span class="v">Any</span><span class="chev">▼</span></div>
+    <div class="inp"><span>Opened:</span><span class="v">This year</span><span class="chev">▼</span></div>
+    <span class="sp"></span>
+    <div class="btn"><span data-i="download"></span>Export CSV</div>
+    <div class="btn pri"><span data-i="plus"></span>Open Case</div>
+  </div>
+  <div class="chips"><span class="chip on">All open <em>11</em></span><span class="chip">Open <em>5</em></span><span class="chip">Under investigation <em>3</em></span><span class="chip">Pending prosecution <em>3</em></span><span class="chip">Closed <em>27</em></span></div>
+
+  <div class="panel">
+    <table><thead><tr><th>Case No.</th><th>Title</th><th>Lead Investigator</th><th>Priority</th><th>Status</th><th>Linked incidents</th><th>Opened</th><th>Actions</th></tr></thead><tbody>
+      <tr class="sel"><td class="id">CASE-2026-00023</td><td class="strong">Poblacion store thefts</td><td>Insp. A. Villanueva</td><td><span class="b r">High</span></td><td><span class="b bl">Under investigation</span></td><td>2</td><td class="muted">Dec 1, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">CASE-2026-00021</td><td class="strong">Bagumbayan burglary series</td><td>Insp. J. Navarro</td><td><span class="b a">Medium</span></td><td><span class="b p">Pending prosecution</span></td><td>3</td><td class="muted">Nov 24, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">CASE-2026-00018</td><td class="strong">Highway hit-and-run</td><td>Insp. A. Villanueva</td><td><span class="b r">High</span></td><td><span class="b bl">Under investigation</span></td><td>1</td><td class="muted">Nov 15, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">CASE-2026-00016</td><td class="strong">San Roque vandalism</td><td>Insp. L. Bautista</td><td><span class="b s">Low</span></td><td><span class="b s">Open</span></td><td>1</td><td class="muted">Nov 10, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">CASE-2026-00014</td><td class="strong">Public market robberies</td><td>Insp. J. Navarro</td><td><span class="b r">High</span></td><td><span class="b bl">Under investigation</span></td><td>2</td><td class="muted">Nov 4, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">CASE-2026-00012</td><td class="strong">Luna St. night disturbances</td><td>Insp. L. Bautista</td><td><span class="b a">Medium</span></td><td><span class="b s">Open</span></td><td>1</td><td class="muted">Oct 28, 2026</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+    </tbody></table>
+    <div class="pager"><span>Showing 1–6 of 11 open cases</span><span class="sp"></span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">›</span></div>
+  </div>
+
+  <section class="grid" style="grid-template-columns:1.2fr 1fr">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="ph"><h2>Case Detail · <span class="id" style="font-size:13px">CASE-2026-00023</span></h2><span class="b r" style="margin-left:6px">High</span><span class="b bl">Under investigation</span></div>
+        <div class="pb">
+          <div class="steps" style="margin-bottom:18px">
+            <div class="step done"><span class="n" data-i="check" style="padding:0"></span>Open</div><div class="ln done"></div>
+            <div class="step cur"><span class="n">2</span>Under investigation</div><div class="ln"></div>
+            <div class="step"><span class="n">3</span>Pending prosecution</div><div class="ln"></div>
+            <div class="step"><span class="n">4</span>Closed</div>
+          </div>
+          <dl class="kv">
+            <dt>Title</dt><dd>Poblacion store thefts</dd>
+            <dt>Lead investigator</dt><dd>Insp. Andrea Villanueva · Badge 0045</dd>
+            <dt>Opened</dt><dd>2026-12-01 by Insp. A. Villanueva</dd>
+            <dt>Description</dt><dd style="line-height:1.5">Series of store thefts and burglaries around Rizal and Luna Streets, Poblacion.</dd>
+          </dl>
+          <div class="callout amber" style="margin:14px 0"><span data-i="lock"></span><span>Only the Chief can close a case, with a closing remark, and not while a linked warrant is still Active.</span></div>
+          <div style="display:flex;gap:10px"><div class="btn pri"><span data-i="check"></span>Move to pending prosecution</div><div class="btn"><span data-i="edit"></span>Reassign investigator</div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Linked Incidents</h2><span class="muted" style="margin-left:auto">Only Approved incidents can be linked</span></div>
+        <table><thead><tr><th>Incident No.</th><th>Type</th><th>Location</th><th>Status</th></tr></thead><tbody>
+          <tr><td class="id">INC-2026-01029</td><td>Burglary</td><td>12 Luna St., Poblacion</td><td><span class="b g">Approved</span></td></tr>
+          <tr><td class="id">INC-2026-00988</td><td>Theft</td><td>Rizal St. corner Mabini, Poblacion</td><td><span class="b g">Approved</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Linked Warrants</h2><a class="link" href="warrants_permits.html">Open module →</a></div>
+        <table><thead><tr><th>Warrant No.</th><th>Type</th><th>Subject</th><th>Status</th></tr></thead><tbody>
+          <tr><td class="id">WRT-2026-00047</td><td>Arrest</td><td>R. Mendoza</td><td><span class="b bl">Pending approval</span></td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="ph"><h2>Case Notes &amp; Updates</h2><span class="muted" style="margin-left:auto">Append-only</span></div>
+      <div class="pb">
+        <div class="tl">
+          <div class="it"><div class="h"><b>Insp. A. Villanueva</b> · Dec 3, 21:38</div><div class="tx">Requested arrest warrant for suspect R. Mendoza; awaiting Chief approval.</div></div>
+          <div class="it"><div class="h"><b>Insp. A. Villanueva</b> · Dec 2, 15:10</div><div class="tx">Store owner on Luna St. identified the suspect from a shop camera still.</div></div>
+          <div class="it"><div class="h"><b>Rafael Dela Rosa (Chief)</b> · Dec 1, 17:02</div><div class="tx">Reviewed the file and raised priority to High; INC-2026-00988 added as related.</div></div>
+          <div class="it"><div class="h"><b>Insp. A. Villanueva</b> · Dec 1, 14:30</div><div class="tx">Linked INC-2026-01029 (approved) and started the initial canvass.</div></div>
+        </div>
+        <div class="field" style="margin-top:6px"><label>Add case note <i>*</i></label><div class="ctl area">Type an update (1–2,000 characters). Notes cannot be edited after saving.</div><div class="hint" style="text-align:right">0 / 2,000</div></div>
+        <div class="btn pri"><span data-i="plus"></span>Add note</div>
+      </div>
+    </div>
+  </section>
+  <div class="foot"><span>Role-scoped view: Chief / Supervisor can update, reassign and close cases</span><span>All records shown are fictional demo data</span></div>
+</main></div>
+<script src="rms.js"></script></body></html>
