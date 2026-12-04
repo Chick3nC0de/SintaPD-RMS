@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Incidents</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={key:'incidents',title:'Incident Reports',sub:'Report intake, review and location mapping · Module 2'}</script>
+<aside class="side"></aside>
+<div class="main"><header class="top"></header>
+<main class="content">
+  <div class="toolbar">
+    <div class="inp grow"><span data-i="search"></span>Search incident no., address or narrative</div>
+    <div class="inp"><span>Type:</span><span class="v">All types</span><span class="chev">▼</span></div>
+    <div class="inp"><span>Date:</span><span class="v">Last 30 days</span><span class="chev">▼</span></div>
+    <div class="inp"><span>Officer:</span><span class="v">Any</span><span class="chev">▼</span></div>
+    <span class="sp"></span>
+    <div class="btn"><span data-i="download"></span>Export CSV</div>
+    <div class="btn pri"><span data-i="plus"></span>New Incident Report</div>
+  </div>
+  <div class="chips"><span class="chip on">All <em>24</em></span><span class="chip">Submitted <em>8</em></span><span class="chip">Under review <em>5</em></span><span class="chip">Approved <em>9</em></span><span class="chip">Rejected <em>2</em></span><span class="chip" style="margin-left:auto;border-color:#fde68a;background:#fffbeb;color:#92400e">Location pending <em style="background:#fde68a;color:#92400e">1</em></span></div>
+
+  <div class="panel">
+    <table><thead><tr><th>Incident No.</th><th>Type</th><th>Location</th><th>Coordinates / Geocode</th><th>Status</th><th>Reported by</th><th>Occurred</th><th>Actions</th></tr></thead><tbody>
+      <tr class="sel"><td class="id">INC-2026-01033</td><td>Vandalism</td><td>45 Mabini Ave., San Roque</td><td><span class="mono" style="color:#94a3b8">— , —</span> &nbsp;<span class="b a">Pending · not yet mapped</span></td><td><span class="b bl">Submitted</span></td><td>Badge 0187</td><td class="muted">Dec 3, 20:40</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01032</td><td>Theft</td><td>123 Rizal St., Poblacion</td><td><span class="mono">14.5995, 120.9842</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b bl">Submitted</span></td><td>Badge 0214</td><td class="muted">Nov 27, 21:15</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01031</td><td>Assault</td><td>Purok 3, Brgy. Bagumbayan</td><td><span class="mono">14.6012, 120.9779</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b a">Under review</span></td><td>Badge 0102</td><td class="muted">Dec 2, 23:05</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01029</td><td>Burglary</td><td>12 Luna St., Poblacion</td><td><span class="mono">14.5981, 120.9856</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b g">Approved</span></td><td>Badge 0214</td><td class="muted">Dec 1, 03:30</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01027</td><td>Traffic Accident</td><td>National Hwy. km 12</td><td><span class="mono">14.6150, 120.9702</span> &nbsp;<span class="b p">Manual entry</span></td><td><span class="b g">Approved</span></td><td>Badge 0231</td><td class="muted">Nov 30, 07:45</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01024</td><td>Domestic Disturbance</td><td>8 Bonifacio St., Brgy. Bagumbayan</td><td><span class="mono">14.6033, 120.9761</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b a">Under review</span></td><td>Badge 0102</td><td class="muted">Nov 29, 22:10</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01021</td><td>Robbery</td><td>Public Market, San Roque</td><td><span class="mono">14.5972, 120.9811</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b g">Approved</span></td><td>Badge 0187</td><td class="muted">Nov 28, 18:25</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+      <tr><td class="id">INC-2026-01018</td><td>Noise Complaint</td><td>Purok 5, Brgy. Bagumbayan</td><td><span class="mono">14.6040, 120.9795</span> &nbsp;<span class="b g">Geocoded</span></td><td><span class="b r">Rejected</span></td><td>Badge 0231</td><td class="muted">Nov 26, 23:40</td><td><span class="ia"><span class="ibtn" data-i="eye"></span><span class="ibtn" data-i="edit"></span></span></td></tr>
+    </tbody></table>
+    <div class="pager"><span>Showing 1–8 of 24 incident reports</span><span class="sp"></span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span></div>
+  </div>
+
+  <section class="grid" style="grid-template-columns:1.25fr 1fr">
+    <div class="panel">
+      <div class="ph"><h2>Incident Detail · <span class="id" style="font-size:13px">INC-2026-01033</span></h2><span class="b bl" style="margin-left:6px">Submitted</span><span class="b a">Pending · not yet mapped</span></div>
+      <div class="pb">
+        <div class="steps" style="margin-bottom:18px">
+          <div class="step done"><span class="n" data-i="check" style="padding:0"></span>Submitted</div><div class="ln done"></div>
+          <div class="step cur"><span class="n">2</span>Under review</div><div class="ln"></div>
+          <div class="step"><span class="n">3</span>Approved / Rejected</div>
+        </div>
+        <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px">
+          <dl class="kv" style="grid-template-columns:104px 1fr">
+            <dt>Type</dt><dd>Vandalism</dd>
+            <dt>Occurred</dt><dd>2026-12-03 20:40</dd>
+            <dt>Address</dt><dd>45 Mabini Ave., San Roque, Sinta</dd>
+            <dt>Reported by</dt><dd>Janine Abad · Badge 0187</dd>
+            <dt>Involved</dt><dd>Badge 0187, Badge 0231</dd>
+            <dt>Narrative</dt><dd style="line-height:1.5">Store shutter and signage damaged by unknown persons; owner reported at 20:40.</dd>
+          </dl>
+          <div>
+            <div class="map"><div class="pin"><span data-i="pin"></span>Location not yet mapped</div></div>
+            <div class="box" style="margin-top:10px">
+              <div style="display:flex;justify-content:space-between;font-size:12px"><span class="muted">Geocode status</span><b style="color:#92400e">PENDING</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;margin-top:6px"><span class="muted">Automatic retries</span><b>1 of 3 · next in ~8 min</b></div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;margin-top:6px"><span class="muted">Last result</span><b>Mapping service timed out (&gt; 3 s)</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="callout blue" style="margin:14px 0"><span data-i="info"></span><span>The report was saved normally. Mapping is retried automatically (max 3 times, 10 min apart). You can also enter coordinates manually.</span></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <div class="btn ok"><span data-i="check"></span>Mark under review</div>
+          <div class="btn"><span data-i="map"></span>Enter coordinates manually</div>
+          <div class="btn dis"><span data-i="refresh"></span>Retry now (Administrator)</div>
+          <div class="btn danger"><span data-i="x"></span>Reject</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="ph"><h2>New Incident Report</h2><span class="muted" style="margin-left:auto"><span style="color:#dc2626">*</span> required</span></div>
+      <div class="pb">
+        <div class="row2">
+          <div class="field"><label>Incident type <i>*</i></label><div class="ctl">Vandalism<span class="chev">▼</span></div></div>
+          <div class="field"><label>Date &amp; time occurred <i>*</i></label><div class="ctl">2026-12-03 &nbsp; 20:40</div></div>
+        </div>
+        <div class="field"><label>Street address <i>*</i></label><div class="ctl">45 Mabini Ave., San Roque</div><div class="hint">The address is mapped automatically when you submit.</div></div>
+        <div class="row2">
+          <div class="field"><label>City <i>*</i></label><div class="ctl">Sinta</div></div>
+          <div class="field"><label>Reporting officer <i>*</i></label><div class="ctl">0187 · J. Abad<span class="chev">▼</span></div></div>
+        </div>
+        <div class="field"><label>Involved officers</label><div class="ctl" style="gap:8px"><span class="pill">0187 · Abad ✕</span><span class="pill">0231 · Lacson ✕</span><span style="color:#94a3b8">Add officer…</span></div></div>
+        <div class="field"><label>Narrative <i>*</i></label><div class="ctl area bad">Shutter damaged.</div><div class="err"><span>● Narrative must be at least 20 characters.</span><span class="muted">16 / 20</span></div></div>
+        <div style="display:flex;gap:10px;margin-top:4px"><div class="btn pri"><span data-i="check"></span>Submit report</div><div class="btn">Save draft</div><div class="btn" style="margin-left:auto">Cancel</div></div>
+      </div>
+    </div>
+  </section>
+  <div class="foot"><span>Role-scoped view: Chief / Supervisor can review, approve or reject incidents</span><span>All records shown are fictional demo data</span></div>
+</main></div>
+<script src="rms.js"></script></body></html>

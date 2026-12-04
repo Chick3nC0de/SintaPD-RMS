@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Sign in</title>
+<link rel="stylesheet" href="rms.css">
+<style>
+body{min-height:100vh}
+.left{width:640px;flex:none;background:linear-gradient(160deg,#0f2742 0%,#0b1e36 70%);color:#cbd5e1;padding:56px 60px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.left:after{content:"";position:absolute;right:-140px;bottom:-140px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.04)}
+.left .shield{width:64px;height:64px;border-radius:16px}.left .shield svg{width:38px;height:38px}
+.left h1{color:#fff;font-size:34px;line-height:1.2;margin:34px 0 10px;letter-spacing:-.4px}
+.left p.lead{font-size:15px;color:#a9bbd2;line-height:1.6;max-width:470px}
+.feat{margin-top:46px;display:flex;flex-direction:column;gap:22px}
+.feat div{display:flex;gap:14px;align-items:flex-start}
+.feat .ic{background:rgba(255,255,255,.1);color:#e2e8f0;width:38px;height:38px;border-radius:10px}
+.feat b{display:block;color:#fff;font-size:14px;margin-bottom:3px}.feat span{font-size:12.5px;color:#9db0c8;line-height:1.5}
+.lbrand{margin-top:auto;font-size:12px;color:#8aa0bb;line-height:1.6;position:relative;z-index:1}.lbrand b{color:#e2e8f0}
+.right{flex:1;display:flex;align-items:center;justify-content:center;padding:40px}
+.lcard{width:470px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px 36px;box-shadow:0 10px 30px rgba(15,23,42,.07)}
+.lcard h2{font-size:24px;letter-spacing:-.3px}.lcard .s1{color:#64748b;margin:5px 0 18px;font-size:13px}
+.station{display:flex;align-items:center;gap:10px;background:#f1f5f9;border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin-bottom:18px;font-size:12.5px}
+.station b{display:block;font-size:12.5px}.station span{color:#64748b;font-size:11.5px}
+.station svg{color:#1e3a8a}
+.ctl.big{padding:11px 12px;font-size:13.5px}.ctl.big svg{width:17px;height:17px;color:#94a3b8;margin-right:9px}
+.signin{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:9px;padding:12px;font-weight:700;font-size:14px;margin:6px 0 16px}
+.sec-note{display:flex;gap:10px;background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:9px;padding:11px 13px;font-size:12px;line-height:1.5}
+.sec-note svg{width:17px;height:17px;margin-top:1px}
+.demo{margin-top:20px;padding-top:16px;border-top:1px dashed #cbd5e1}
+.demo .t{font-size:11px;letter-spacing:.8px;color:#64748b;font-weight:700;margin-bottom:9px}
+.demo .chips .chip{padding:5px 11px;font-size:12px}
+.lfoot{position:absolute;bottom:18px;right:40px;font-size:11px;color:#94a3b8}
+.right{position:relative}
+.feat .ic{display:flex;align-items:center;justify-content:center;flex:none}.feat .ic svg{display:block}
+</style></head><body>
+<section class="left">
+  <div class="shield" data-i="shield"></div>
+  <h1>Sinta Police Department<br>Records &amp; Operations<br>Management System</h1>
+  <p class="lead">One secure workspace for officer records, incident reports, case filing, warrants &amp; permits, and equipment control.</p>
+  <div class="feat">
+    <div><div class="ic" data-i="users"></div><p><b>Role-based access</b><span>Six SPD roles see only the modules and actions they are cleared for.</span></p></div>
+    <div><div class="ic" data-i="history"></div><p><b>Every action is audit-logged</b><span>Creates, updates, approvals and sign-ins are recorded with time, user and IP.</span></p></div>
+    <div><div class="ic" data-i="lock"></div><p><b>Secure sessions</b><span>Tokens expire after 60 minutes; idle sessions sign out after 15 minutes.</span></p></div>
+  </div>
+  <div class="lbrand"><b>MLN&amp;BM Systems Inc.</b> · Trinidad Group<br>SIA1 Group Project · BSIT 3-1 · SRS v1.0</div>
+</section>
+<section class="right">
+  <div class="lcard">
+    <h2>Sign in</h2><div class="s1">Authorized SPD personnel only.</div>
+    <div class="station"><div data-i="pin"></div><div><b>Sinta Police Department · Central Records Office</b><span>Station terminal · Secure LAN (HTTPS)</span></div></div>
+    <div class="field"><label>Username or badge no. <i>*</i></label><div class="ctl big"><span data-i="user"></span><span style="color:#94a3b8">e.g., rdelarosa or 0214</span></div></div>
+    <div class="field"><label>Password <i>*</i></label><div class="ctl big"><span data-i="key"></span><span style="color:#94a3b8;letter-spacing:2px">••••••••••••</span><span class="sp" data-i="eye" style="color:#94a3b8"></span></div></div>
+    <a class="signin" href="dashboard.html">Sign in <span data-i="logout" style="display:inline-flex"></span></a>
+    <div class="sec-note"><span data-i="info"></span><span><b>Security notice:</b> your account locks for 15 minutes after 5 failed sign-in attempts. Activity on this system is monitored and audited.</span></div>
+    <div class="demo"><div class="t">PROTOTYPE ONLY · DEMO ROLE</div>
+      <div class="chips"><span class="chip on">Chief / Supervisor</span><span class="chip">Investigator</span><span class="chip">Patrol Officer</span><span class="chip">Equipment Custodian</span><span class="chip">Administrator</span></div></div>
+  </div>
+  <div class="lfoot">Fictional demo data · Academic prototype</div>
+</section>
+<script src="rms.js"></script></body></html>
