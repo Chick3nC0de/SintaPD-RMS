@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Warrants &amp; Permits</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={key:'warrants',title:'Warrants & Permits',sub:'Warrant approvals and permit expiry tracking · Module 4 · as of December 3, 2026'}</script>
+<aside class="side"></aside>
+<div class="main"><header class="top"></header>
+<main class="content">
+  <section class="cards c4">
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#fee2e2;color:#b91c1c" data-i="alert"></div>Expired</div><div class="val" style="color:#b91c1c">1</div><div class="note">Warrant needs renewal or closure</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#fef3c7;color:#b45309" data-i="clock"></div>Expiring in 7 Days</div><div class="val" style="color:#b45309">3</div><div class="note">1 warrant · 2 permits</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#dbeafe;color:#1d4ed8" data-i="file"></div>Pending Approval</div><div class="val" style="color:#1d4ed8">2</div><div class="note">Awaiting Chief decision</div></div>
+    <div class="card m sm"><div class="lab"><div class="ic" style="background:#dcfce7;color:#15803d" data-i="check"></div>Active Warrants</div><div class="val">9</div><div class="note">Includes those expiring soon</div></div>
+  </section>
+
+  <div class="toolbar">
+    <div class="seg" data-target=".panel[data-kind]"><span class="on" data-v="all">All records</span><span data-v="warrants">Warrants</span><span data-v="permits">Permits</span></div>
+    <div class="inp grow" style="margin-left:6px"><span data-i="search"></span>Search warrant / permit no. or name</div>
+    <div class="inp"><span>Status:</span><span class="v">All</span><span class="chev">▼</span></div>
+    <div class="inp"><span>Expiring within:</span><span class="v">7 days</span><span class="chev">▼</span></div>
+    <span class="sp"></span>
+    <div class="btn pri"><span data-i="plus"></span>Register Warrant</div>
+    <div class="btn"><span data-i="plus"></span>Register Permit</div>
+  </div>
+
+  <div class="panel" data-kind="warrants">
+    <div class="ph"><h2>Warrants</h2><span class="muted" style="margin-left:auto">Showing 7 of 14</span></div>
+    <table><thead><tr><th>Warrant No.</th><th>Type</th><th>Subject</th><th>Court</th><th>Case</th><th>Issued</th><th>Expires</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+      <tr><td class="id">WRT-2026-00047</td><td>Arrest</td><td class="strong">R. Mendoza</td><td>RTC Br. 12</td><td class="id">CASE-2026-00023</td><td class="muted">Dec 1, 2026</td><td>Mar 1, 2027</td><td><span class="b bl">Pending approval</span></td><td><span class="btn ok sm"><span data-i="check"></span>Approve</span> <span class="btn danger sm">Revoke</span></td></tr>
+      <tr><td class="id">WRT-2026-00046</td><td>Search</td><td class="strong">Unit 4, Mabini Apts.</td><td>MTC Br. 3</td><td class="id">CASE-2026-00021</td><td class="muted">Dec 2, 2026</td><td>Mar 2, 2027</td><td><span class="b bl">Pending approval</span></td><td><span class="btn ok sm"><span data-i="check"></span>Approve</span> <span class="btn danger sm">Revoke</span></td></tr>
+      <tr><td class="id">WRT-2026-00044</td><td>Search</td><td class="strong">Warehouse, Brgy. Bagumbayan</td><td>MTC Br. 3</td><td class="id">CASE-2026-00021</td><td class="muted">Nov 5, 2026</td><td style="color:#b45309;font-weight:700">Dec 5, 2026 · in 2 days</td><td><span class="b a">Expiring</span></td><td><span class="btn sm">Execute</span> <span class="btn danger sm">Revoke</span></td></tr>
+      <tr><td class="id">WRT-2026-00041</td><td>Arrest</td><td class="strong">D. Reyes</td><td>RTC Br. 12</td><td class="id">CASE-2026-00018</td><td class="muted">Nov 2, 2026</td><td style="color:#b91c1c;font-weight:700">Dec 2, 2026 · expired</td><td><span class="b r">Expired</span></td><td><span class="btn sm">View</span></td></tr>
+      <tr><td class="id">WRT-2026-00039</td><td>Arrest</td><td class="strong">L. Fernandez</td><td>RTC Br. 12</td><td class="id">CASE-2026-00014</td><td class="muted">Oct 20, 2026</td><td>Jan 20, 2027</td><td><span class="b g">Active</span></td><td><span class="btn sm">Execute</span> <span class="btn danger sm">Revoke</span></td></tr>
+      <tr><td class="id">WRT-2026-00036</td><td>Arrest</td><td class="strong">A. Cruz</td><td>RTC Br. 7</td><td class="id">CASE-2026-00021</td><td class="muted">Oct 12, 2026</td><td>Jan 12, 2027</td><td><span class="b s">Executed</span></td><td><span class="btn sm">View</span></td></tr>
+      <tr><td class="id">WRT-2026-00033</td><td>Search</td><td class="strong">Vehicle, plate ABC 1234</td><td>MTC Br. 3</td><td class="id">CASE-2026-00016</td><td class="muted">Oct 1, 2026</td><td>Dec 30, 2026</td><td><span class="b r">Revoked</span></td><td><span class="btn sm">View</span></td></tr>
+    </tbody></table>
+  </div>
+
+  <div class="panel" data-kind="permits">
+    <div class="ph"><h2>Permits</h2><span class="muted" style="margin-left:auto">Showing 5 of 63</span></div>
+    <table><thead><tr><th>Permit No.</th><th>Type</th><th>Holder</th><th>Holder address</th><th>Issued</th><th>Expires</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+      <tr><td class="id">PRM-2026-00117</td><td>Firearm licence</td><td class="strong">M. Santos</td><td>27 Mabini Ave., San Roque</td><td class="muted">Dec 8, 2025</td><td style="color:#b45309;font-weight:700">Dec 8, 2026 · in 5 days</td><td><span class="b a">Expiring</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+      <tr><td class="id">PRM-2026-00122</td><td>Event permit</td><td class="strong">Poblacion Fiesta Org.</td><td>Municipal Hall, Poblacion</td><td class="muted">Nov 20, 2026</td><td style="color:#b45309;font-weight:700">Dec 10, 2026 · in 7 days</td><td><span class="b a">Expiring</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+      <tr><td class="id">PRM-2026-00109</td><td>Firearm licence</td><td class="strong">R. Aquino</td><td>5 Luna St., Poblacion</td><td class="muted">Sep 14, 2026</td><td>Sep 14, 2027</td><td><span class="b g">Active</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+      <tr><td class="id">PRM-2026-00104</td><td>Event permit</td><td class="strong">Bagumbayan Youth League</td><td>Brgy. Hall, Bagumbayan</td><td class="muted">Aug 30, 2026</td><td>Dec 20, 2026</td><td><span class="b g">Active</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+      <tr><td class="id">PRM-2026-00098</td><td>Firearm licence</td><td class="strong">E. Domingo</td><td>14 Bonifacio St., Bagumbayan</td><td class="muted">Jul 2, 2026</td><td>Jul 2, 2027</td><td><span class="b g">Active</span></td><td><span class="btn sm"><span data-i="edit"></span>Update</span></td></tr>
+    </tbody></table>
+  </div>
+  <div class="foot"><span>Role-scoped view: Chief / Supervisor can approve or revoke warrants · Expired and expiring items are flagged by the daily 00:05 check</span><span>All records shown are fictional demo data</span></div>
+</main></div>
+<script src="rms.js"></script></body></html>

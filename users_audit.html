@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sinta PD RMS – Users &amp; Audit Log</title>
+<link rel="stylesheet" href="rms.css"></head><body>
+<script>window.PAGE={user:'admin',key:'audit',title:'Users & Audit Log',sub:'Account management and system audit trail · Administration'}</script>
+<aside class="side"></aside>
+<div class="main"><header class="top"></header>
+<main class="content">
+  <section class="grid" style="grid-template-columns:1.75fr 1fr">
+    <div class="panel">
+      <div class="ph"><h2>User Accounts</h2><span class="muted">9 accounts · one role per user</span><div class="btn pri sm" style="margin-left:auto"><span data-i="plus"></span>Create user</div></div>
+      <table><thead><tr><th>Username</th><th>Linked officer</th><th>Role</th><th>Last sign-in</th><th>Account</th><th>Actions</th></tr></thead><tbody>
+        <tr><td class="strong">malonzo</td><td>Marites Alonzo · 0010</td><td><span class="rb p">Administrator</span></td><td class="muted">Dec 3, 18:05</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">rdelarosa</td><td>Rafael Dela Rosa · 0001</td><td><span class="rb bl">Chief / Supervisor</span></td><td class="muted">Dec 3, 18:12</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">avillanueva</td><td>Andrea Villanueva · 0045</td><td><span class="rb s">Investigator</span></td><td class="muted">Dec 3, 17:40</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">jnavarro</td><td>Jose Navarro · 0051</td><td><span class="rb s">Investigator</span></td><td class="muted">Dec 3, 16:22</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">rcastillo</td><td>Rommel Castillo · 0214</td><td><span class="rb g">Patrol Officer</span></td><td class="muted">Dec 3, 07:58</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">jabad</td><td>Janine Abad · 0187</td><td><span class="rb g">Patrol Officer</span></td><td class="muted">Dec 3, 20:31</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">klacson</td><td>Kevin Lacson · 0231</td><td><span class="rb g">Patrol Officer</span></td><td class="muted">Dec 3, 20:41</td><td><span class="b a">Locked · until 21:01</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">tsalazar</td><td>Teresa Salazar · 0244</td><td><span class="rb a">Records Clerk</span></td><td class="muted">Dec 3, 08:15</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+        <tr><td class="strong">pmendez</td><td>Paolo Mendez · 0252</td><td><span class="rb a">Equipment Custodian</span></td><td class="muted">Dec 3, 08:02</td><td><span class="b g">Active</span></td><td><span class="ia"><span class="ibtn" data-i="edit"></span><span class="ibtn" data-i="key"></span></span></td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="panel">
+      <div class="ph"><h2>Create User Account</h2><span class="muted" style="margin-left:auto"><span style="color:#dc2626">*</span> required</span></div>
+      <div class="pb">
+        <div class="field"><label>Username <i>*</i></label><div class="ctl">avasquez</div></div>
+        <div class="field"><label>Temporary password <i>*</i></label><div class="ctl">••••••••••••<span class="chev" style="font-size:12px">show</span></div><div class="hint">At least 12 characters, with upper- and lower-case letters and a digit.</div></div>
+        <div class="row2">
+          <div class="field"><label>Role <i>*</i></label><div class="ctl">Investigator<span class="chev">▼</span></div></div>
+          <div class="field"><label>Linked officer <i>*</i></label><div class="ctl">0066 · A. Vasquez<span class="chev">▼</span></div></div>
+        </div>
+        <div class="callout blue" style="margin-bottom:14px"><span data-i="info"></span><span>No self-registration: only Administrators create accounts. The user must change the temporary password at first sign-in.</span></div>
+        <div style="display:flex;gap:10px"><div class="btn pri"><span data-i="check"></span>Create account</div><div class="btn">Cancel</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="panel">
+    <div class="ph"><h2>Audit Log</h2><span class="b s" style="background:#e0e7ff;color:#1e3a8a"><span data-i="lock" style="display:none"></span>Append-only</span><span class="muted">Entries cannot be edited or deleted · retained at least 12 months</span><div class="btn sm" style="margin-left:auto"><span data-i="download"></span>Export CSV</div></div>
+    <div class="pb" style="padding-bottom:12px;border-bottom:1px solid var(--line)">
+      <div class="toolbar">
+        <div class="inp grow" style="max-width:340px"><span data-i="search"></span>Search user, action or record</div>
+        <div class="inp"><span>User:</span><span class="v">All</span><span class="chev">▼</span></div>
+        <div class="inp"><span>Action:</span><span class="v">All</span><span class="chev">▼</span></div>
+        <div class="inp"><span>Date:</span><span class="v">Dec 3, 2026</span><span class="chev">▼</span></div>
+        <div class="inp"><span>Result:</span><span class="v">All</span><span class="chev">▼</span></div>
+      </div>
+    </div>
+    <table><thead><tr><th>Timestamp (UTC+08:00)</th><th>User</th><th>Action</th><th>Target record</th><th>Details</th><th>Client IP</th><th>Result</th></tr></thead><tbody>
+      <tr><td class="mono">2026-12-03 21:52:41</td><td class="muted">system</td><td class="strong">GEOCODE</td><td class="id">INC-2026-01033</td><td class="muted">Mapping service timeout (&gt; 3 s) · retry 1 of 3</td><td class="mono">—</td><td><span class="b a">Pending · retry</span></td></tr>
+      <tr><td class="mono">2026-12-03 21:52:40</td><td>jabad</td><td class="strong">CREATE</td><td class="id">INC-2026-01033</td><td class="muted">Incident report submitted</td><td class="mono">10.20.4.31</td><td><span class="b g">Success</span></td></tr>
+      <tr><td class="mono">2026-12-03 21:38:05</td><td>avillanueva</td><td class="strong">UPDATE</td><td class="id">CASE-2026-00023</td><td class="muted">Case note added</td><td class="mono">10.20.4.12</td><td><span class="b g">Success</span></td></tr>
+      <tr><td class="mono">2026-12-03 21:20:33</td><td>rdelarosa</td><td class="strong">APPROVE</td><td class="id">INC-2026-01029</td><td class="muted">Status: Under review → Approved</td><td class="mono">10.20.4.5</td><td><span class="b g">Success</span></td></tr>
+      <tr><td class="mono">2026-12-03 20:46:31</td><td>klacson</td><td class="strong">LOGIN</td><td class="muted">—</td><td class="muted">5 failed attempts · account locked 15 min</td><td class="mono">10.20.4.44</td><td><span class="b r">Locked · 423</span></td></tr>
+      <tr><td class="mono">2026-12-03 20:15:47</td><td>pmendez</td><td class="strong">ASSIGN</td><td class="mono" style="font-weight:700">RD-0091</td><td class="muted">Issued to Badge 0231</td><td class="mono">10.20.4.18</td><td><span class="b g">Success</span></td></tr>
+      <tr><td class="mono">2026-12-03 19:47:22</td><td>rcastillo</td><td class="strong">UPDATE</td><td class="id">INC-2026-01015</td><td class="muted">Not the author or not a draft · access denied</td><td class="mono">10.20.4.31</td><td><span class="b r">Denied · 403</span></td></tr>
+      <tr><td class="mono">2026-12-03 19:05:10</td><td>tsalazar</td><td class="strong">CREATE</td><td class="id">PRM-2026-00122</td><td class="muted">Event permit registered</td><td class="mono">10.20.4.9</td><td><span class="b g">Success</span></td></tr>
+      <tr><td class="mono">2026-12-03 18:12:44</td><td>rdelarosa</td><td class="strong">LOGIN</td><td class="muted">—</td><td class="muted">Signed in</td><td class="mono">10.20.4.5</td><td><span class="b g">Success</span></td></tr>
+    </tbody></table>
+    <div class="pager"><span>Showing 1–9 of 312 entries today</span><span class="sp"></span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">…</span><span class="pg">35</span><span class="pg">›</span></div>
+  </div>
+  <div class="foot"><span>Role-scoped view: Administrator manages accounts · Chief / Supervisor has read-only access to the audit log · Timestamps stored in UTC</span><span>All records shown are fictional demo data</span></div>
+</main></div>
+<script src="rms.js"></script></body></html>
